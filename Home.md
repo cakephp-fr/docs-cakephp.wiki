@@ -4,7 +4,9 @@ Lexique des termes utilisés dans la documentation de CakePHP:
 
 English       | Traduction en Français
 ------------- | ----------------------
+cell          | cell
 controller    | controller
+element       | element
 model         | model
 template      | template
 view          | view
