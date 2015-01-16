@@ -1,23 +1,3 @@
-Dans la plupart des cas, les termes techniques en anglais vont être conservés.
-
-Lexique des termes utilisés dans la documentation de CakePHP:
-
-English             | Traduction en Français
---------------------| ----------------------
-asset               | 
-cell                | cell
-controller          | controller
-element             | element
-hard-coder          | 
-inflected           | 
-inflection          | 
-mapper              | 
-mocked              | 
-model               | model
-parse               | 
-router              | router
-serialized          | sérialisé
-stubbed             | 
-template            | template
-to cache            | mettre en cache
-view                | view
+Dans ce wiki, vous trouverez :
+- [Un lexique de traduction](https://github.com/cakephp-fr/docs-cakephp/wiki/Lexique-de-traduction-des-termes-techniques)
+- [Une ROADMAP pour la traduction](https://github.com/cakephp-fr/docs-cakephp/wiki/ROADMAP-Traduction) des divers projets autour de CakePHP.
