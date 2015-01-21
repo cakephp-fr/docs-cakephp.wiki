@@ -5,6 +5,7 @@ Lexique des termes utilisés dans la documentation de CakePHP:
 English             | Traduction en Français
 --------------------| ----------------------
 asset               | 
+cast                | 
 cell                | cell
 controller          | controller
 element             | element
@@ -12,6 +13,7 @@ hard-coder          |
 inflected           | 
 inflection          | 
 mapper              | 
+marshalling         | 
 mocked              | 
 model               | model
 parse               | 
