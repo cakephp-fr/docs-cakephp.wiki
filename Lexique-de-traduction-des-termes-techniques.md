@@ -6,10 +6,12 @@ English             | Traduction en Français |   Description/Explication  |
 --------------------| -----------------------|----------------------------|
 asset               |                        |                            |
 cast                |                        |                            |
+character set       | jeu de caractères      |                            |
 cell                | cell                   |                            |
 controller          | controller             |                            |
 element             | element                |                            |
 hard-coder          |                        |                            |
+identifier          | identifier             |                            |
 inflected           |                        |                            |
 inflection          |                        |                            |
 mapper              |                        |                            |
