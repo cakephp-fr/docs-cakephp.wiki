@@ -22,6 +22,7 @@ Ci-dessous les étapes pour participer à la traduction :
 2. Forkez le dépôt officiel de la doc de cakephp ici. Forker veut dire faire une copie du dépôt de la doc officiel "cakephp / docs" sur le serveur de github mais à votre nom "votreNom / docs". Vous pourrez ainsi cloner votre dépôt (= récupérer les fichiers sur votre ordinateur) que vous venez de forker et le modifier sur votre ordinateur. Pusher vers votre dépôt et envoyez ensuite des pull request via le site de github.
 3. Quand vous clonez votre dépôt sur votre ordinateur, toutes les branches sont normalement présentes. Dans le cas où la branche 3.0 n'est pas présente, vous pouvez faire ceci :
 
+    git fetch origin
     git checkout --track origin/3.0
 
 Ça parait un peu compliqué au début, mais à long terme, ça vaut vraiment le coup d'utiliser git pour versionner ses projets. Accrochez-vous et ça coulera bientôt de source ! En plus la majorité des projets open source utilisent git et github, donc l'installation servira !
