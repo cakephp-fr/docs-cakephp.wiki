@@ -2,7 +2,7 @@
 
 Les branches qui sont maintenues pour la traduction sont les suivantes: **master**, **2.7** et **3.0**.
 
-La liste suivante est une liste des fichiers à traduire ou à relire:
+Liste des fichiers à traduire ou à relire:
 - [ ] [Inflector](http://book.cakephp.org/3.0/fr/core-libraries/inflector.html)
 - [ ] [Plugins-Assets](http://book.cakephp.org/3.0/fr/console-and-shells/plugin-assets.html)
 - [ ] [Routing](http://book.cakephp.org/3.0/fr/development/routing.html)
