@@ -7,6 +7,7 @@ Liste des fichiers à traduire ou à relire:
 - [x] [Routing](http://book.cakephp.org/3.0/fr/development/routing.html)
 - [x] [Database et Basics](http://book.cakephp.org/3.0/fr/orm/database-basics.html)
 - [x] [Migrations](http://book.cakephp.org/3.0/fr/migrations.html)
+- [ ] [Guide de Migration](http://book.cakephp.org/3.0/fr/appendices/3-0-migration-guide.html)
 
 # Plugins
 
