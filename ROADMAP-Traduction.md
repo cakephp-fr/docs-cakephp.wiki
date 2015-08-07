@@ -3,10 +3,9 @@
 Les branches qui sont maintenues pour la traduction sont les suivantes: **master**, **2.x** et **3.x**.
 
 Liste des fichiers à traduire ou à relire:
-- [ ] [Inflector](http://book.cakephp.org/3.0/fr/core-libraries/inflector.html)
-- [ ] [Plugins-Assets](http://book.cakephp.org/3.0/fr/console-and-shells/plugin-assets.html)
-- [ ] [Routing](http://book.cakephp.org/3.0/fr/development/routing.html)
-- [ ] [Database et Basics](http://book.cakephp.org/3.0/fr/orm/database-basics.html)
+- [x] [Inflector](http://book.cakephp.org/3.0/fr/core-libraries/inflector.html)
+- [x] [Routing](http://book.cakephp.org/3.0/fr/development/routing.html)
+- [x] [Database et Basics](http://book.cakephp.org/3.0/fr/orm/database-basics.html)
 - [x] [Migrations](http://book.cakephp.org/3.0/fr/migrations.html)
 
 # Plugins
