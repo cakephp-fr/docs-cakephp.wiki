@@ -1,4 +1,4 @@
-Voici un petit guide pour toute personne souhaitant participer à la traduction en français de la documentation sur github.
+Voici un petit guide pour toute personne souhaitant participer à la traduction en français de la documentation de CakePHP sur github.
 
 - La modification de la documentation se fait sur https://github.com/cakephp/docs.
    - CakePHP 2 : branche master
