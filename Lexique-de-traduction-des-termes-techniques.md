@@ -4,7 +4,7 @@ Lexique des termes utilisés dans la documentation de CakePHP:
 
 English             | Traduction en Français |   Description/Explication  |
 --------------------| -----------------------|----------------------------|
-asset               |                        |                            |
+asset               |                        | js, img, css, ...          |
 cast                |                        |                            |
 character set       | jeu de caractères      |                            |
 cell                | cell                   |                            |
