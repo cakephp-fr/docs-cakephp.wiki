@@ -1,19 +1,10 @@
 # [CakePHP docs](https://github.com/cakephp/docs)
 
-Les branches qui sont maintenues pour la traduction sont les suivantes: **master**, **2.x** et **3.x**.
+Les branches qui sont maintenues pour la traduction sont les suivantes: **master**, **2.x**.
 
-Liste des fichiers à traduire ou à relire:
-- [x] [Inflector](http://book.cakephp.org/3.0/fr/core-libraries/inflector.html)
-- [x] [Routing](http://book.cakephp.org/3.0/fr/development/routing.html)
-- [x] [Database et Basics](http://book.cakephp.org/3.0/fr/orm/database-basics.html)
-- [x] [Migrations](http://book.cakephp.org/3.0/fr/migrations.html)
-- [x] [Récupérer Données ORM](http://book.cakephp.org/3.0/fr/orm/retrieving-data-and-resultsets.html)
-- [x] [Guide de Migration](http://book.cakephp.org/3.0/fr/appendices/3-0-migration-guide.html)
-- [x] [Helpers](http://book.cakephp.org/3.0/fr/console-and-shells/helpers.html)
+Les documentations pour CakePHP 2 et CakePHP 3 sont maintenant à jour en français.
 
 # Plugins
-
-La façon de traduire les plugins n'est pas encore totalement définie pour CakePHP 3 ce sera possible dans un futur très proche.
 
 Voici les projets que l'on souhaite voir traduit (n'hésitez pas à proposer les plugins, projets que vous souhaitez voir traduits):
 
